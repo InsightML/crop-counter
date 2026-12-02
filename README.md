@@ -405,5 +405,5 @@ and offer as a network service also makes *its* source available to its
 users under AGPL-3.0. If you want to host a version of this commercially
 without that obligation, you have two options: use the
 [hosted InsightML portal](https://portal.insightml.io) instead of running
-this package yourself, or contact InsightML (hello@insightml.io) about a
+this package yourself, or contact InsightML (info@insightml.io) about a
 commercial licence.
